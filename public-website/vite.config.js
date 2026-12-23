@@ -8,7 +8,7 @@ export default defineConfig({
         alias: {
             "@shared-ui": fileURLToPath(new URL("../shared-ui/src", import.meta.url)),
         },
-        dedupe: ["react", "react-dom"],
+        dedupe: ["react", "react-dom", "react-router-dom", "react-router"],
     },
     server: {
         fs: { allow: [".."] },
